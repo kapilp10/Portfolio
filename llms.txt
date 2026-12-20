@@ -11,11 +11,11 @@ Explore project examples, technical skills, and work experience across data scie
 - AI project prototyping
 
 ## Portfolio Pages
-- [Home](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/)
-- [About](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/about.html)
-- [Skills](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/skills.html)
-- [Projects](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/projects.html)
-- [Work Experience](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/experience.html)
-- [Contact](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/contact.html)
-- [GitHub](https://github.com/kapilp10)
-- [LinkedIn](https://www.linkedin.com/in/kapil-paliwal-60531b347/)
+- [Home](https://portfolio-kapil-paliwal.vercel.app/)
+- [About](https://portfolio-kapil-paliwal.vercel.app/)
+- [Skills](https://portfolio-kapil-paliwal.vercel.app/)
+- [Projects](https://portfolio-kapil-paliwal.vercel.app/)
+- [Work Experience](https://portfolio-kapil-paliwal.vercel.app/)
+- [Contact](https://portfolio-kapil-paliwal.vercel.app/)
+- [GitHub](https://portfolio-kapil-paliwal.vercel.app/)
+- [LinkedIn](https://portfolio-kapil-paliwal.vercel.app/)
