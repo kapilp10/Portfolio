@@ -11,11 +11,11 @@ Explore project examples, technical skills, and work experience across data scie
 - AI project prototyping
 
 ## Portfolio Pages
-- [Home](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/)
-- [About](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/about.html)
-- [Skills](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/skills.html)
-- [Projects](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/projects.html)
-- [Work Experience](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/experience.html)
-- [Contact](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/contact.html)
+- [Home](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/)
+- [About](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/about.html)
+- [Skills](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/skills.html)
+- [Projects](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/projects.html)
+- [Work Experience](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/experience.html)
+- [Contact](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/contact.html)
 - [GitHub](https://github.com/kapilp10)
 - [LinkedIn](https://www.linkedin.com/in/kapil-paliwal-60531b347/)
