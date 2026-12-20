@@ -1,0 +1,20 @@
+# Kapil Paliwal
+
+> Kapil Paliwal is a data science enthusiast building machine learning, AI, and analytics projects. Explore his 
+
+Kapil Paliwal is a data science enthusiast building machine learning, AI, and analytics projects. Explore his skills, work experience, and portfolio.
+
+## Core Capabilities
+- Web-based product ready for immediate onboarding
+- Focused workflow for modern teams and indie builders
+
+## Product Details
+- Category: ai-tools
+- Pricing: freemium
+- Official Website: https://my-portfolio-two-beige-2g16qyg8e8.vercel.app
+
+## Key Links
+- [Homepage](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app)
+- [Documentation](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/docs)
+- [Pricing](https://my-portfolio-two-beige-2g16qyg8e8.vercel.app/pricing)
+- [AntiGhost Listing](http://localhost:3000/tool/kapil-paliwal)
