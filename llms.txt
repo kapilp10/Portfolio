@@ -1,0 +1,21 @@
+# Kapil Paliwal
+
+> Kapil Paliwal is a data science enthusiast whose portfolio showcases projects in machine learning, AI, and analytics.
+
+Explore project examples, technical skills, and work experience across data science, machine learning, deep learning, and web development.
+
+## Core Capabilities
+- Data analysis and visualization
+- Machine learning and predictive modeling
+- Deep learning and computer vision
+- AI project prototyping
+
+## Portfolio Pages
+- [Home](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/)
+- [About](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/about.html)
+- [Skills](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/skills.html)
+- [Projects](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/projects.html)
+- [Work Experience](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/experience.html)
+- [Contact](https://my-portfolio-djrenaw29-kapil-paliwals-projects-1538f7ce.vercel.app/contact.html)
+- [GitHub](https://github.com/kapilp10)
+- [LinkedIn](https://www.linkedin.com/in/kapil-paliwal-60531b347/)
